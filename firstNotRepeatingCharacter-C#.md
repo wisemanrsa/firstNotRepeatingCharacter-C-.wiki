@@ -14,8 +14,7 @@ For `s = "abacabaabacaba"`, the output should be
 There are no characters in this string that do not repeat.
 
 # Solutuion
-
-`char firstNotRepeatingCharacter(string s) {`
+    `char firstNotRepeatingCharacter(string s) {`
     `var arr = s.ToCharArray();`
     `for(int x = 0; x < arr.Length; x++)`
     `{`
