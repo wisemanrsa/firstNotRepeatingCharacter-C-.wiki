@@ -16,10 +16,10 @@ There are no characters in this string that do not repeat.
 # Solutuion
 
     char firstNotRepeatingCharacter(string s) {
-    var arr = s.ToCharArray();
-    for(int x = 0; x < arr.Length; x++)
-    {
+      var arr = s.ToCharArray();
+      for(int x = 0; x < arr.Length; x++)
+      {
         if (s.IndexOf(arr[x]) == s.LastIndexOf(arr[x])) return arr[x];
+      }
+      return '_';
     }
-    return '_';
-}
